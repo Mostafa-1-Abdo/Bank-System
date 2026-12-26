@@ -1,21 +1,34 @@
-# Visual Studio Cache & Options
+# Visual Studio local state and caches
 .vs/
 *.user
-*.vcxproj.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.opendb
+ipch/
 
-# Build Output (C++)
+# Native C++ build output
 x64/
+x86/
+Win32/
 Debug/
 Release/
 *.exe
 *.pdb
 *.ilk
 *.obj
+*.ipch
+*.tlog
+*.idb
+*.pch
+*.iobj
+*.ipdb
+*.lastbuildstate
 
-# Dynamic Data Files (Ignored to keep repository clean)
+# Local runtime data (do not commit account records or logs)
 *.txt
 0
 
-# Exceptions (Files to keep in version control)
-!README.md
+# Bundled assets
 !Currencies.txt
+!Users.txt.template
